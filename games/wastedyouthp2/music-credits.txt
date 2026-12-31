@@ -67,7 +67,3 @@ The credits' Music block lists every track above as "Title - Artist", with the l
 "Raw Stiles tracks: CC BY 4.0, looped". The Raw Stiles tracks are CC BY 4.0, which asks for
 the credit, the licence and a note that the track was changed (here: cut to a loop); this
 file and that line are how the build gives it.
-
-Downloaded, not used
---------------------
-"Twin Magnums" (Raw Stiles, CC BY 4.0)
