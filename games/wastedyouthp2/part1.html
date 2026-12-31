@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Wasted Youth, Part 1</title>
+<style>
+  :root { --bar: 30px; }
+  html, body { height: 100%; margin: 0; background: #0b0b0b; overflow: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font: 12px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; color: #7d7d7d; }
+  /* the game is 600 x 440: as large as the window allows, never stretched, at most twice its own size */
+  #stage { width: min(100vw, calc((100vh - var(--bar)) * 600 / 440), 1200px); aspect-ratio: 600 / 440; background: #000; }
+  #stage ruffle-player { width: 100%; height: 100%; display: block; }
+  #bar { height: var(--bar); width: min(100vw, 1200px); box-sizing: border-box; padding: 0 8px;
+         display: flex; gap: 14px; align-items: center; justify-content: space-between; white-space: nowrap; }
+  #bar span { overflow: hidden; text-overflow: ellipsis; }
+  #bar .links { flex: none; }
+  @media (max-width: 900px) { #bar .hint { display: none; } }
+  #bar a, #bar button { color: #a9a9a9; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-decoration: underline; }
+  #bar a:hover, #bar button:hover { color: #fff; }
+  noscript { color: #ddd; padding: 20px; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="bar">
+  <span>Wasted Youth, Part 1 &middot; v1.3 as released</span>
+  <span class="hint">Arrow keys and Space &middot; saves stay in this browser</span>
+  <span class="links"><button id="fs" type="button" tabindex="-1">Full screen</button> &middot; <a href="index.html" target="_blank" rel="noopener">Open Part 2</a></span>
+</div>
+<noscript>This page needs JavaScript: the game runs in Ruffle, a Flash Player emulator.</noscript>
+
+<script>
+  window.RufflePlayer = window.RufflePlayer || {};
+  window.RufflePlayer.config = {
+    publicPath: "https://unpkg.com/@ruffle-rs/ruffle@0.8.0/",
+    // publicPath: "ruffle/",        // Ruffle is served from this site, fixed at the version the game was tested on
+    autoplay: "off",              // one click starts the game, turns the sound on and gives it the keyboard
+    unmuteOverlay: "hidden",
+    letterbox: "on",
+    scale: "showAll",             // keep 600:440 in full screen as well (the game itself asks for "stretch to fit")
+    forceScale: true,
+    contextMenu: "on",            // right-click: full screen, and Ruffle's save manager (back up or restore saves)
+    openUrlMode: "confirm",       // links inside the game ask before they open
+    warnOnUnsupportedContent: false
+  };
+</script>
+<script src="https://unpkg.com/@ruffle-rs/ruffle@0.8.0/ruffle.js"></script>
+<!-- <script src="ruffle/ruffle.js"></script> -->
+<script>
+  (function () {
+    var stage = document.getElementById("stage");
+    var player;
+    try {
+      player = window.RufflePlayer.newest().createPlayer();
+      stage.appendChild(player);
+      // ?b= only makes a browser fetch a new build instead of a cached one; saves are kept per site, not per file
+      player.ruffle().load({ url: "WastedYouth_Part1_fixed.swf?b=202612140026" });
+    } catch (e) {
+      stage.textContent = "The game could not start: " + e;
+      stage.style.cssText += ";color:#ddd;display:flex;align-items:center;justify-content:center";
+      return;
+    }
+    // A click beside the game must not take the keyboard away from it.
+    document.addEventListener("mousedown", function (e) {
+      if (!player.contains(e.target) && !(e.target.closest && e.target.closest("a"))) {
+        e.preventDefault();
+      }
+    });
+    document.getElementById("fs").addEventListener("click", function () {
+      var api = player.ruffle();
+      if (api.isFullscreen) { api.exitFullscreen(); } else { api.requestFullscreen(); }
+      player.focus();
+    });
+    window.addEventListener("focus", function () { player.focus(); });
+  })();
+</script>
+</body>
+</html>

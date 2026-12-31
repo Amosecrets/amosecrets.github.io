@@ -1,0 +1,81 @@
+Music embedded in WastedYouth_Part2.swf
+========================================
+
+None of Part 1's own soundtrack is in this build. Every music slot holds one of the
+tracks below, cut to a bar-aligned loop of about 48 seconds. Licences were read on each
+track's page on 2026-12-12. Full details: music/sources.json, music/loops/loops.json.
+
+Nobody has listened to these in the game yet: they were chosen from the artists' own
+tags and from measurements (tempo, key, how busy, how even). Any of them can be swapped
+by changing one line in build.sh.
+
+By time of day (as in Part 1: one tune indoors and one outdoors for each part of the day)
+----------------------------------------------------------------------------------------
+Title screen         "Praise Be" by Raw Stiles, from "Raw Material Vol. 3"
+                     https://rawstiles.bandcamp.com/track/praise-be
+                     CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+Indoors, morning     "Studio Apartment" by HoliznaCC0, from "City Slacker"
+                     https://freemusicarchive.org/music/holiznacc0/city-slacker/studio-apartment/
+                     CC0 1.0 (public domain dedication; credited as a courtesy)
+
+Indoors, noon        "Morning Coffee" by HoliznaCC0, from "Lo-fi And Chill"
+                     https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/morning-coffee/
+                     CC0 1.0
+
+Dormitories,         "Nightcrawler" by Raw Stiles, from "Raw Material Vol. 3"
+evening              https://rawstiles.bandcamp.com/track/nightcrawler
+                     CC BY 4.0
+
+Outdoors, morning    "Wilshire Fairfax" by Raw Stiles, from "Raw Material Vol. 3"
+                     https://rawstiles.bandcamp.com/track/wilshire-fairfax
+                     CC BY 4.0
+
+Outdoors, noon       "Balcony Views" by Raw Stiles, from "Raw Material Vol. 3"
+                     https://rawstiles.bandcamp.com/track/balcony-views
+                     CC BY 4.0
+
+Outdoors, evening    "Roof Tops" by HoliznaCC0, from "Summer Air (Lo-fi)"
+                     https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/roof-tops/
+                     CC0 1.0
+
+Outdoors, midnight   "Shadow Self" by HoliznaCC0, from "Beats From The Crypt"
+                     https://freemusicarchive.org/music/holiznacc0/beats-from-the-crypt/shadow-self/
+                     CC0 1.0
+
+For particular scenes
+---------------------
+Mr Ross at the       "Carnival Of Souls" by HoliznaCC0, from "Beats From The Crypt"
+hidden door          https://freemusicarchive.org/music/holiznacc0/beats-from-the-crypt/carnival-of-souls/
+(mission 13)         CC0 1.0
+                     Replaces "Twin Magnums", which the demo used here: slower, sparser and darker.
+
+Indoors at midnight  "Haunted Houses" by HoliznaCC0, from "Horseless Headman ( Halloween Beats )"
+(Mystery Meat,       https://freemusicarchive.org/music/holiznacc0/horseless-headman-halloween-beats/haunted-houses/
+Terrorist Alert:     CC0 1.0
+Actual)              Part 1 has silence indoors at night; these two missions get a quiet, playful creep.
+
+The school shut      "Canon Event ( Lofi , Sad , Reflection )" by HoliznaCC0, from "Public Domain Lofi"
+(The Epilogue and    https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/canon-event-lofi-sad-reflection/
+The End, up to the   CC0 1.0
+basement)            The basement itself is left exactly as Part 1 has it.
+
+After the run        "Lost On The Freeway" by HoliznaCC0, from "Lost"
+(finding Hammy,      https://freemusicarchive.org/music/holiznacc0/lost/lost-on-the-freeway/
+the alarm)           CC0 1.0
+
+The Playground at    "On The Other Side Of Bad ( LoFi , Nostalgic )" by HoliznaCC0, from "Public Domain Lofi"
+the end, the will,   https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/on-the-other-side-of-bad-lofi-nostalgic-mp3/
+the credits          CC0 1.0
+
+What the game itself shows
+--------------------------
+The credits' Music block lists every track above as "Title - Artist", with the line
+"Raw Stiles tracks: CC BY 4.0, looped". The Raw Stiles tracks are CC BY 4.0, which asks for
+the credit, the licence and a note that the track was changed (here: cut to a loop); this
+file and that line are how the build gives it.
+
+Downloaded, not used
+--------------------
+"Twin Magnums" (Raw Stiles, CC BY 4.0) is still in music/ and can go back in one line.
+Eleven other candidates are in music/candidates/ with their licences in candidates.json.

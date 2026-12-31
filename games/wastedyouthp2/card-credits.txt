@@ -1,0 +1,108 @@
+PHOTOGRAPHS USED FOR PART 2'S NEW PIGGYMON CARDS
+
+All fifty are from Wikimedia Commons and are public domain or CC0, so no credit is required; this list is kept so
+anyone can check. Each was cropped to the card window (210 x 170); edits are noted. tools/make_cards.py makes them.
+A few are not photographs but old drawings, paintings and printed cards, which are public domain by age.
+
+Atkins           "Naturgeschichte.buffon(gerippe).jpg" by Grund und Holle, Hamburg und Leipzig (a plate from Buffon's natural history). Public domain. The top and bottom of the plate moved together.
+                 https://commons.wikimedia.org/wiki/File:Naturgeschichte.buffon(gerippe).jpg
+Baldrick         "Kanika46.jpg" by GuineaPigQueen at English Wikipedia. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Kanika46.jpg
+Behind You!      "Satins.JPG" by Allen.angel7. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Satins.JPG
+Black Pudding    "Susy the black guinea pig (Cavia porcellus).jpg" by Knijntje143 at Dutch Wikipedia. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Susy_the_black_guinea_pig_(Cavia_porcellus).jpg
+Bouncer          "Yeah? (16639596907).jpg" by Andy Miccone from Finland. CC0.
+                 https://commons.wikimedia.org/wiki/File:Yeah%3F_(16639596907).jpg
+Budgie Smuggler  "Guinea pig with its feathered playmate 2.jpg" by FTKelle. CC0.
+                 https://commons.wikimedia.org/wiki/File:Guinea_pig_with_its_feathered_playmate_2.jpg
+Bugs             "A Guinea pig and its carrot.jpg" by Kuli. CC0.
+                 https://commons.wikimedia.org/wiki/File:A_Guinea_pig_and_its_carrot.jpg
+Bundle           "Three young quinea pigs 1.JPG" by Czech Wikipedia user Marzper. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Three_young_quinea_pigs_1.JPG
+Buttocks         "Two Guinea Pigs Snuggling.jpg" by Lottie. CC0.
+                 https://commons.wikimedia.org/wiki/File:Two_Guinea_Pigs_Snuggling.jpg
+Celebrity        "Cavia Porcellus (Guinea Pig).jpg" by Aldrina A Manashe. CC0.
+                 https://commons.wikimedia.org/wiki/File:Cavia_Porcellus_(Guinea_Pig).jpg
+Chardonnay       "Lubieniecki Still life with guinea pigs.jpg" by Teodor Lubieniecki (a painting). Public domain.
+                 https://commons.wikimedia.org/wiki/File:Lubieniecki_Still_life_with_guinea_pigs.jpg
+Crispy           "Cuy colorado.JPG" by Dtarazona. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Cuy_colorado.JPG
+Dave             "Cavia porcellus 3581853.jpg" by Jesse Rorabaugh. CC0. Colour turned down.
+                 https://commons.wikimedia.org/wiki/File:Cavia_porcellus_3581853.jpg
+Dinner Queue     "Gruppe von Meerschweinchen.jpg" by Zoidy. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Gruppe_von_Meerschweinchen.jpg
+Doodle           "Edward Lear - The Seven Families 12.png" by Edward Lear (a drawing). Public domain.
+                 https://commons.wikimedia.org/wiki/File:Edward_Lear_-_The_Seven_Families_12.png
+Dumpling         "Fat Adie pictures 001.jpg" by Kazulanth. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Fat_Adie_pictures_001.jpg
+First Edition    "How to Hold Pets - 1.jpg" by an unknown author (a card given away with Ogden's cigarettes). Public domain. Zoomed in on two of its three pictures.
+                 https://commons.wikimedia.org/wiki/File:How_to_Hold_Pets_-_1.jpg
+Gandalf          "PSM V67 D202 Guinea pig with long rough albino coat.png" by an unknown author (Popular Science Monthly, volume 67). Public domain.
+                 https://commons.wikimedia.org/wiki/File:PSM_V67_D202_Guinea_pig_with_long_rough_albino_coat.png
+Gobshite         "Guinea pig 8379.JPG" by Steven Lek. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Guinea_pig_8379.JPG
+Goth             "BOBIKx04x05x2014.jpg" by 2022 test nepodobny. CC0. Colour turned down.
+                 https://commons.wikimedia.org/wiki/File:BOBIKx04x05x2014.jpg
+Humbug           "Meerschweinchen im wildpark.jpg" by Tetzemann. CC0. Made black and white.
+                 https://commons.wikimedia.org/wiki/File:Meerschweinchen_im_wildpark.jpg
+Jaffa            "An orange American guinea pig.jpg" by Sk5555544. CC0. Colour turned up a little.
+                 https://commons.wikimedia.org/wiki/File:An_orange_American_guinea_pig.jpg
+Jailbird         "Meerschweinchen Vorderpfoten.jpg" by Xocolatl. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Meerschweinchen_Vorderpfoten.jpg
+Jaws             "Cavia porcellus Kawia domowa ziewa.png" by Miłośnik Zwierząt974. CC0.
+                 https://commons.wikimedia.org/wiki/File:Cavia_porcellus_Kawia_domowa_ziewa.png
+Knobhead         "American Crested Guinea Pig.jpg" by AnthonyW1254. CC0.
+                 https://commons.wikimedia.org/wiki/File:American_Crested_Guinea_Pig.jpg
+Lab Rat          "Guinea pig tumor sizing.jpg" by Linda Bartlett (National Cancer Institute). Public domain.
+                 https://commons.wikimedia.org/wiki/File:Guinea_pig_tumor_sizing.jpg
+Lassie           "Leashed guinea pig.JPG" by CaptainJae at English Wikipedia. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Leashed_guinea_pig.JPG
+Lord Muck        "Appley dapplys nursery rhymes 14.jpg" by Beatrix Potter (a drawing, 1917). Public domain.
+                 https://commons.wikimedia.org/wiki/File:Appley_dapplys_nursery_rhymes_14.jpg
+Lost Property    "Guinea pig girl frends in carrier box.jpg" by FTKelle. CC0.
+                 https://commons.wikimedia.org/wiki/File:Guinea_pig_girl_frends_in_carrier_box.jpg
+Meerkat          "Glatthaarhausmeerschweinchen.jpg" by Mayrae. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Glatthaarhausmeerschweinchen.jpg
+Minge            "9868Guinea pigs of the Philippines 12.jpg" by Judgefloro. CC0. Colour turned up a little.
+                 https://commons.wikimedia.org/wiki/File:9868Guinea_pigs_of_the_Philippines_12.jpg
+Not A Hamster    "Bob, the guinea pig.jpg" by Tboggi (Commons gives the author as "selbst", the uploader himself). Public domain.
+                 https://commons.wikimedia.org/wiki/File:Bob,_the_guinea_pig.jpg
+Old Crock        "Pre-Inca ceramic guinea pig from Mochica culture (ca. 1000-500 AD).jpg" by Unknown Inca from Mochica (Peru). Public domain. Tinted brown.
+                 https://commons.wikimedia.org/wiki/File:Pre-Inca_ceramic_guinea_pig_from_Mochica_culture_(ca._1000-500_AD).jpg
+Peaches          "Baby guinea pig eats peach.jpg" by Beyazaltın. CC0.
+                 https://commons.wikimedia.org/wiki/File:Baby_guinea_pig_eats_peach.jpg
+Polly            "Cavia porcellus - Museo Civico di Storia Naturale Giacomo Doria - Genoa, Italy - DSC02856.JPG" by Daderot. CC0.
+                 https://commons.wikimedia.org/wiki/File:Cavia_porcellus_-_Museo_Civico_di_Storia_Naturale_Giacomo_Doria_-_Genoa,_Italy_-_DSC02856.JPG
+Rug              "Morče.jpg" by Karelj. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Mor%C4%8De.jpg
+Scotch Egg       "Cavia abissina.png" by AB. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Cavia_abissina.png
+Sicknote         "Guinea pig injection.jpg" by Linda Bartlett (National Cancer Institute). Public domain.
+                 https://commons.wikimedia.org/wiki/File:Guinea_pig_injection.jpg
+Slowcoach        "Guinea Pig with cat and tortoise.JPG" by Czech Wikipedia user Marzper. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Guinea_Pig_with_cat_and_tortoise.JPG
+Spartacus, Spartacus, Spartacus, Spartacus, Spartacus and Spartacus "Guinea pig stable.jpg" by Martin B Smith Jr. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Guinea_pig_stable.jpg
+Squatter         "La maison des cochons d'inde !.jpg" by Brigitte ALLIOT. CC0.
+                 https://commons.wikimedia.org/wiki/File:La_maison_des_cochons_d%27inde_!.jpg
+Starter          "Guinea Cat (17392792795).jpg" by Andy Miccone from Finland. CC0.
+                 https://commons.wikimedia.org/wiki/File:Guinea_Cat_(17392792795).jpg
+Still Life       "Beck, Jakob Samuel — Stillleben mit Meerschweinchen — 1765-70 — Mattes 2022-03-25.jpeg" by Mattes (his photograph of the painting by Jakob Samuel Beck, 1765-70). Public domain.
+                 https://commons.wikimedia.org/wiki/File:Beck,_Jakob_Samuel_%E2%80%94_Stillleben_mit_Meerschweinchen_%E2%80%94_1765-70_%E2%80%94_Mattes_2022-03-25.jpeg
+Streaker         "Skinnypigs2.jpg" by Tetrabert at en.wikipedia. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Skinnypigs2.jpg
+Tosser           "Conill d'indies Carbonet.jpg" by BTMR13. CC0. A black bar drawn over the eyes.
+                 https://commons.wikimedia.org/wiki/File:Conill_d%27indies_Carbonet.jpg
+Trifle           "8 month old female guinea pig 2.JPG" by Osolos at English Wikipedia. Public domain.
+                 https://commons.wikimedia.org/wiki/File:8_month_old_female_guinea_pig_2.JPG
+Truffle          "Morsko prase.JPG" by Dugouha. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Morsko_prase.JPG
+Twinings         "BlossomsBabiesDay2Sept25 008.jpg" by Mieux2002. Public domain.
+                 https://commons.wikimedia.org/wiki/File:BlossomsBabiesDay2Sept25_008.jpg
+Weedkiller       "Sasu the Guinea Pig (26722155994).png" by Andy Miccone from Finland. CC0.
+                 https://commons.wikimedia.org/wiki/File:Sasu_the_Guinea_Pig_(26722155994).png
+Whatsisname      "Cavia.jpg" by Tukka. Public domain.
+                 https://commons.wikimedia.org/wiki/File:Cavia.jpg
+
+The licence shown is the one on each file's Commons page on 19 December 2026.
