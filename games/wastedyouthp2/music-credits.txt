@@ -1,15 +1,8 @@
 Music embedded in WastedYouth_Part2.swf
 ========================================
 
-None of Part 1's own soundtrack is in this build. Every music slot holds one of the
-tracks below, cut to a bar-aligned loop of about 48 seconds. Licences were read on each
-track's page on 2026-12-12. Full details: music/sources.json, music/loops/loops.json.
+None of Part 1's own soundtrack is in this build.
 
-Nobody has listened to these in the game yet: they were chosen from the artists' own
-tags and from measurements (tempo, key, how busy, how even). Any of them can be swapped
-by changing one line in build.sh.
-
-By time of day (as in Part 1: one tune indoors and one outdoors for each part of the day)
 ----------------------------------------------------------------------------------------
           "Praise Be" by Raw Stiles, from "Raw Material Vol. 3"
                      https://rawstiles.bandcamp.com/track/praise-be
