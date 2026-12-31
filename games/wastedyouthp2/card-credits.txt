@@ -1,7 +1,7 @@
 PHOTOGRAPHS USED FOR PART 2'S NEW PIGGYMON CARDS
 
 All fifty are from Wikimedia Commons and are public domain or CC0, so no credit is required; this list is kept so
-anyone can check. Each was cropped to the card window (210 x 170); edits are noted. tools/make_cards.py makes them.
+anyone can check. Each was cropped to the card window (210 x 170); edits are noted.
 A few are not photographs but old drawings, paintings and printed cards, which are public domain by age.
 
            "Naturgeschichte.buffon(gerippe).jpg" by Grund und Holle, Hamburg und Leipzig (a plate from Buffon's natural history). Public domain. The top and bottom of the plate moved together.
