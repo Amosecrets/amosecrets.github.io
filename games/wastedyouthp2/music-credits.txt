@@ -39,18 +39,15 @@ None of Part 1's own soundtrack is in this build.
        "Carnival Of Souls" by HoliznaCC0, from "Beats From The Crypt"
            https://freemusicarchive.org/music/holiznacc0/beats-from-the-crypt/carnival-of-souls/
         CC0 1.0
-                     Replaces "Twin Magnums", which the demo used here: slower, sparser and darker.
-
+                    
   "Haunted Houses" by HoliznaCC0, from "Horseless Headman ( Halloween Beats )"
        https://freemusicarchive.org/music/holiznacc0/horseless-headman-halloween-beats/haunted-houses/
     CC0 1.0
-            Part 1 has silence indoors at night; these two missions get a quiet, playful creep.
 
       "Canon Event ( Lofi , Sad , Reflection )" by HoliznaCC0, from "Public Domain Lofi"
     https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/canon-event-lofi-sad-reflection/
    CC0 1.0
-           The basement itself is left exactly as Part 1 has it.
-
+       
         "Lost On The Freeway" by HoliznaCC0, from "Lost"
       https://freemusicarchive.org/music/holiznacc0/lost/lost-on-the-freeway/
            CC0 1.0
